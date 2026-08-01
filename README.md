@@ -1,0 +1,1 @@
+# word_train_chibi_hand_builder_readable
